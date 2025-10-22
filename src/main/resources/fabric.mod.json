@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "weaponmod",
+	"version": "${version}",
+	"name": "weaponmod",
+	"description": "Adds a variety of Weapons to your game",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/weaponmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.weaponmod.Weaponmod"
+		],
+		"fabric-datagen": [
+			"net.weaponmod.WeaponmodDataGenerator"
+		],
+        "client": [
+            "net.weaponmod.WeaponmodClient"
+        ]
+	},
+	"mixins": [
+		"weaponmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
